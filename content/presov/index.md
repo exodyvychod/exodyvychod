@@ -59,7 +59,7 @@ Najväčšmi sa preslávil početnými kráľovskými návštevami a šesť roko
 uschované i poľské korunovačné klenoty. Život na dedine v minulosti približuje
 návštevníkom múzeum ľudovej architektúry pod hradom.
 
-![Stará Ľubovňa](stara-lubovna.jpg)
+![Hrad Stará Ľubovňa](stara-lubovna.jpg)
 
 ### 3. deň: Bardejov – Bardejovské kúpele – drevený kostol - Dukla
 
@@ -134,7 +134,7 @@ kráľa Karola Róberta. Za hodinovou vežou obnovili barokovú biskupskú záhr
 
 ## Variant B (v párnom roku) {#presov-parny .trip-variant}
 
-**Cena: 235&nbsp;€ za ubytovanie** (vo vysokoškolskom internáte v 2-posteľových študentských izbách s vlastným sociálnym zariadením a balkónom. Možnosť ubytovania v hosťovských izbách - chladnička, televízor, wifi - za príplatok 10&nbsp;€/osoba/noc), **polpenziu** a **dopravu** autobusom počas programu.
+**Cena: XXX&nbsp;€ za ubytovanie** (vo vysokoškolskom internáte v 2-posteľových študentských izbách s vlastným sociálnym zariadením a balkónom. Možnosť ubytovania v hosťovských izbách - chladnička, televízor, wifi - za príplatok 10&nbsp;€/osoba/noc), **polpenziu** a **dopravu** autobusom počas programu.
 
 **Záujem o hosťovskú izbu je nutné uviesť v prihláške!**
 
@@ -157,11 +157,11 @@ kráľa Karola Róberta. Za hodinovou vežou obnovili barokovú biskupskú záhr
 
 ![Čierny orol](cierny-orol.jpg)
 
-### 2. deň: Krivany centrum ľudovej kultúry – Krivany kamenný vodný mlyn – Ľutina vyhliadková veža, kostol, skanzen drevených kostolíkov, Galéria Mikuláša Klimčáka
+### 2. deň: Krivany Centrum ľudovej kultúry – Krivany kamenný vodný mlyn – Ľutina vyhliadková veža, kostol, skanzen drevených kostolíkov, Galéria Mikuláša Klimčáka
 
 **Krivany Centrum ľudovej kultúry** - etnografická expozícia prezentujúca ľudovú tradíciu Šariša, s autentickými sýpkami, drevenicou, remeselníckym dvorom, krojmi a amfiteátrom.
 
-![Krivany centrum ľudovej kultúry](krivany-centrum.jpg)
+![Krivany Centrum ľudovej kultúry](krivany-centrum.jpg)
 
 **Krivany kamenný vodný mlyn** - pozoruhodná technická pamiatka zo 17. storočia.
 
@@ -177,7 +177,7 @@ kráľa Karola Róberta. Za hodinovou vežou obnovili barokovú biskupskú záhr
 
 ![Galéria Mikuláša Klimčáka](galeria-mikulasa-klimcaka.jpg)
 
-### 3. deň: Hervartov – Bardejov Židovské suburbium, pamätník holokaustu – Bardejovské kúpele
+### 3. deň: Hervartov – Bardejov Židovské suburbium, Pamätník holokaustu – Bardejovské kúpele
 
 **Hervartov** - drevený rímskokatolícky Kostol svätého Františka z Assisi z konca 15. storočia zapísaný v UNESCO. Ide o najstarší a najzachovalejší drevený kostol na Slovensku.
 
