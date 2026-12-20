@@ -2,38 +2,6 @@
 title = "Odporúčame"
 +++
 
-## Trnava a okolie
-
-**Program:** **Trnava** - mestská veža, Západoslovenské múzeum, Dom hudby Mikuláša Schneidera Trnavského, kostoly - Katedrála sv. Jána Krstiteľa, Kostol Najsvätejšej Trojice, mestské opevnenie, synagógy, seminárne budovy, **Dolná Krupá** - kaštieľ, Beethovenov domček, najväčšie súkromné rozárium M. H. Chotekovej Medolandia, **Modra** - Slovenská ľudová majolika, Múzeum Ľudovíta Štúra, Múzeum slovenskej keramickej plastiky, **Hlohovec** - zámok, záhrady, empírové divadlo, **Partizánske** - mestské múzeum, Baťove domčeky, **Brodzany** - Slovenské múzeum A. S. Puškina, **Častá** - hrad Červený Kameň, **Budmerice** - kaštieľ, **Voderady** - kaštieľ, **Oponice** - Apponyiovská knižnica a Apponyiho poľovnícke múzeum, Topoľčiansky hrad v **Podhradí** pri Topoľčanoch.
-
-**Cena:** XXX&nbsp;€ za ubytovanie na vysokoškolskom internáte v Trnave s výťahom - bunkový systém 2-dvojposteľové izby s vlastným sociálnym zariadením, **polpenziu a dopravu** autobusom počas programu.
-
-### Kontakt
-
-Mgr. Veronika Mondočková  
-Hurbanova 910/18  
-927 01 Šaľa
-
-**Email:** exod.trnava@centrum.sk  
-**Mobil O2:** +421 949 839 315  
-**Mobil 4-ka:** +421 950 385 575
-
-## Okolie Bratislavy
-
-**Program:** **Ivanka pri Dunaji** - Mohyla M. R. Štefánika, **Senec** - mestské múzeum, **Kráľová pri Senci** – Včelárska paseka a skanzen Slovenského zväzu včelárov, **Pezinok** - zámok Šimák, Malokarpatské múzeum, **Svätý Jur** - Literárne a vlastivedné  múzeum, **Malacky** - kaštieľ Pálffyovcov, kaplnka Svätých schodov, synagóga, Múzeum Michala Tillnera, **Kostolište** - pamätná izba Martina Benku, **Kopčany** - Cisársko-kráľovský žrebčín, Kostol sv. Margity Antiochijskej, **Holíč** - zámok, megality, veterný mlyn, **Gbely** - mestská a naftárska expozícia, **Šaštín - Stráže** - Bazilika Sedembolestnej Panny Márie, **Borský Mikuláš** - rodný dom Jána Hollého, **Skalica** - Rotunda sv. Juraja, Františkánsky kostol Sedembolestnej Panny Márie, skalický trdelník, Dom kultúry - projekt Dušana Jurkoviča, expozícia kníhtlače, **Viedeň** - prehliadka mesta: Marie Theresien platz, parlament, Rathaus, **Hofburg** - národná knižnica, pietne miesto Habsburgovcov, klenotnica, Kohlmarkt, Zlatá ulička - **kostol sv. Petra**, **Graben** - Stephansplatz, **Dóm sv. Štefana**, **Schonbrunn** - ružová záhrada, park, bludisko.
-
-**Cena:** XXX&nbsp;€ za ubytovanie na vysokoškolskom internáte v Bratislave bez výťahu v izbách 1-2-3 posteľových so spoločným sociálnym zariadením na chodbe, **polpenziu a dopravu** autobusom počas programu.
-
-### Kontakt
-
-Mgr. Veronika Mondočková  
-Hurbanova 910/18  
-927 01 Šaľa
-
-**Email:** exod.ba@centrum.sk  
-**Mobil O2:** +421 949 839 315  
-**Mobil 4-ka:** +421 950 385 575
-
 ## CHKO Brdy
 
 **Termín: 9. 8. – 15. 8. 2027**
@@ -64,6 +32,26 @@ Budeme se věnovat hlavně návštěvám termálních koupališť (Komárno, Kom
 **Ubytování:** Hotel Danubius Komárno - 2 dvoulůžkové pokoje tvoří buňku s kompletním sociálním zažízením, kuchyňka, wifi, parkoviště.
 
 **Cena:** člen ČMOS XXX,- Kč, nečlen XXX,- Kč za 8 nocí ubytování s polopenzí, dopravu autobusem v místě dle programu, částečně vstupy, organizační výdaje, lektorské a průvodcovské služby.
+
+Podrobné informace na stránce [www.exody.cz](https://exody.cz).  
+**Organizátor:** OR ČMOS PŠ Blansko
+
+### Kontakt
+Jaroslav Zika  
+**Email:** exody@exody.cz  
+**Mobil:** +420 602 212 698
+
+## Brno
+
+**Termín: 16. 8. – 21. 8. 2027**
+
+Putování po skvostech a zaujímavostech Brna a nejbližšího okolí. Navštívíme Petrov, Špilberg, Zelný trh, Brněnskou přehradu, hrad Veveří, Náměšť nad Oslavou, Dolní Kounice, Slavkov, Křtiny, Údolí Lišky Bystroušky.
+
+**Ubytování:** Internát SŠ Brno ve 2-3 lůžkových pokojích se sociálním zařízením, wifi, jídelna, klubovna, parkoviště.
+  
+Ubytování samostantě na pokoji za poplatek 450,- Kč/noc.
+
+**Cena:** člen ČMOS 6900,- Kč, ostatní 7400,- Kč (296 eur) za ubytování s polopenzí, dopravu autobusem dle programu, částečně vstupy, organizační výdaje a pojištění, lektorské a průvodcovské služby.
 
 Podrobné informace na stránce [www.exody.cz](https://exody.cz).  
 **Organizátor:** OR ČMOS PŠ Blansko
