@@ -12,7 +12,7 @@ title = "Odporúčame"
 
 **K dispozici:** parkoviště, venkovní bazén, sauna, wifi, tv na pokoji, klubovna, víceúčelové hřiště, posilovna, venkovní posezení.
 
-**Cena:** člen ČMOS 8350,- Kč, ostatní 8800,- Kč (352 eur) za ubytování s polopenzí, přepravu autobusem každý den podle programu, pojištění, částečné vstupné, organizační výdaje průvodcovskou a lektorskou činnost, materiály a fotodokumentaci k základně.
+**Cena:** člen ČMOS 8350,- Kč, ostatní 8800,- Kč (352 eur) za ubytování s polopenzí, přepravu autobusem každý den podle programu, pojištění, částečné vstupné, organizační výdaje, průvodcovskou a lektorskou činnost, materiály a fotodokumentaci k základně.
 
 Podrobné informace na stránce [www.exody.cz](https://exody.cz).  
 **Organizátor:** OR ČMOS PŠ Blansko
